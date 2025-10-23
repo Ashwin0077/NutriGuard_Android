@@ -1,0 +1,4 @@
+com.nutriguard.billing.test.app-androidTest-0 /Users/ash/Downloads/NutriGuardApp/app/build/generated/res/resValues/androidTest/debug
+com.nutriguard.billing.test.app-mergeDebugAndroidTestResources-1 /Users/ash/Downloads/NutriGuardApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/merged.dir
+com.nutriguard.billing.test.app-mergeDebugAndroidTestResources-2 /Users/ash/Downloads/NutriGuardApp/app/build/intermediates/incremental/debugAndroidTest/mergeDebugAndroidTestResources/stripped.dir
+com.nutriguard.billing.test.app-debugAndroidTest-3 /Users/ash/Downloads/NutriGuardApp/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources

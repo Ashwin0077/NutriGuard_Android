@@ -1,0 +1,4 @@
+#Fri Oct 10 15:32:12 BST 2025
+base.0=/Users/ash/Downloads/NutriGuardApp/app/build/intermediates/dex/debugAndroidTest/mergeProjectDexDebugAndroidTest/0/classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable logo
+id btnCart
+id btnCheckout
+id btnMinus
+id btnPdf
+id btnPlus
+id etCustomer
+id etInvoiceNo
+id rvCart
+id rvProducts
+id tvCgst
+id tvLineTotal
+id tvName
+id tvPrice
+id tvQty
+id tvSgst
+id tvSubtotal
+id tvTotal
+id tvTotals
+layout activity_cart
+layout activity_invoice
+layout activity_main
+layout item_cart
+layout item_product
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name

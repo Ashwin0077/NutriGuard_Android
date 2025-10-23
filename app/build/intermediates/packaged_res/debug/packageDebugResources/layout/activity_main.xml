@@ -1,0 +1,17 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="12dp"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+
+    <ImageButton
+        android:id="@+id/btnCart"
+        android:layout_width="40dp" android:layout_height="40dp"
+        android:layout_gravity="end"
+        android:contentDescription="Cart"
+        android:src="@android:drawable/ic_menu_view" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProducts"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>
